@@ -1,0 +1,41 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    color: #222;
+    background: #f3f5f7;
+}
+
+header {
+    padding: 2rem 1rem;
+    text-align: center;
+    color: white;
+    background: #17324d;
+}
+
+main {
+    max-width: 900px;
+    margin: 2rem auto;
+    padding: 0 1rem;
+}
+
+.products {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 1rem;
+}
+
+.product {
+    padding: 1.25rem;
+    border-radius: 8px;
+    background: white;
+    box-shadow: 0 2px 8px #00000018;
+}
+
+.price {
+    color: #176b45;
+    font-weight: bold;
+}
