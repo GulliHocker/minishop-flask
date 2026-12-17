@@ -6,6 +6,7 @@ products = [
     {"name": "USB-C-Kabel", "price": "9,99 €"},
     {"name": "Bluetooth-Maus", "price": "19,99 €"},
     {"name": "USB-C-Hub", "price": "29,99 €"},
+    {"name": "Kopfhörer", "price": "39,99 €"},
 ]
 
 @app.route("/")
